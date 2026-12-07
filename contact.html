@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="このWebサイトは架空のファッションブランドのものであり、広告を目的としたものではありません。">
+    <!--
+This website was created as a portfolio project
+for a fictional fashion brand.
+It is not intended for advertising or commercial purposes.
+-->
+    <title>CLOTHÉRA</title>
+<style>
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+  }
+</style>
+
+<style>
+  header {
+    visibility: hidden;
+  }
+
+  html.header-ready header {
+    visibility: visible;
+  }
+</style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", async () => {
+    const logo = document.querySelector(".logo img");
+
+    if (logo) {
+      try {
+        await logo.decode();
+      } catch (e) {}
+    }
+
+    await document.fonts.ready;
+
+    requestAnimationFrame(() => {
+      document.documentElement.classList.add("header-ready");
+    });
+  });
+</script>
+
+<link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/logo2.png" type="image/png">
+</head>
+<body>
+    <header>        
+        <nav class="nav">
+            <ul><li><div class="logo">
+<a href="index.html"><img alt="logo" src="images/logo3.png" fetchpriority="high"
+loading="eager" width="150" height=auto ></a></div></li>
+                <li><a href="men.html" class="line">MEN</a></li>
+                <li><a href="woman.html" class="line">WOMAN</a></li>
+                <li><a href="accessory.html" class="line">ACCESSORY</a></li>
+                <li><a href="contact.html" class="line">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+ 
+    <main class="contact-page">
+      <div class="contact">
+        <h1>CONTACT</h1>
+        <p>以下のフォームの項目に入力し、送信してください。</p>
+          <p class="usuku">
+※休業日、営業時間外のお問い合わせにつきましては、翌営業日以降のご返信となります。<br>
+※メールアドレス、電話番号の記入に誤りがありますと、当社よりご連絡が出来ない場合がございますので、ご注意ください。</p></div>
+            <form>
+  <div>
+    <label>お問い合わせ種別</label>
+    <select class="dropdown" >
+        <option>　</option>
+        <option>ご注文について</option>
+        <option>商品について</option>
+        <option>Webサイトについて</option>
+        <option>その他</option>
+    </select>
+  </div>
+  <div>
+    <label>商品番号</label>
+    <input type="text" class="text" size="45" value="" />
+  </div>
+  <div>
+    <label><span>必須</span>お名前</label>
+    <input type="text" class="text" size="45" value="" />
+  </div>
+             
+  <div>
+    <label><span>必須</span>メールアドレス</label>
+    <input type="text" class="text" size="45" value="" />
+  </div>
+             
+  
+ 
+  <div>
+    <label><span>必須</span>お問い合わせ内容</label>
+    <textarea cols="60" rows="10" name="comments" id="comments"></textarea>
+  </div>
+  <div class="button">
+    <input type="submit" class="submit" value="送信する" />
+  </div>
+</form>
+    </main>
+
+    <footer>
+        <p>&copy; CLOTHÉRA</p>
+    </footer>
+</body>
+</html>

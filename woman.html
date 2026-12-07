@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="このWebサイトは架空のファッションブランドのものであり、広告を目的としたものではありません。">
+    <!--
+This website was created as a portfolio project
+for a fictional fashion brand.
+It is not intended for advertising or commercial purposes.
+-->
+<title>CLOTHÉRA</title>
+<style>
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+  }
+</style>
+
+<style>
+  header {
+    visibility: hidden;
+  }
+
+  html.header-ready header {
+    visibility: visible;
+  }
+</style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", async () => {
+    const logo = document.querySelector(".logo img");
+
+    if (logo) {
+      try {
+        await logo.decode();
+      } catch (e) {}
+    }
+
+    await document.fonts.ready;
+
+    requestAnimationFrame(() => {
+      document.documentElement.classList.add("header-ready");
+    });
+  });
+</script>
+
+<link rel="stylesheet" href="style.css">
+<link href="images/logo2.png" rel="icon" type="image/png"/>
+</head>
+<body>
+<header>
+<nav class="nav">
+<ul><li><div class="logo">
+<a href="index.html"><img alt="logo" src="images/logo3.png" fetchpriority="high"
+loading="eager" width="150" height=auto ></a></div></li>
+<li><a class="line" href="men.html">MEN</a></li>
+<li><a class="line" href="woman.html">WOMAN</a></li>
+<li><a class="line" href="accessory.html">ACCESSORY</a></li>
+<li><a class="line" href="contact.html">CONTACT</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<div class="main">
+<img alt="WOMAN" src="images/wo2.jpg"/><h1>WOMAN</h1></div>
+<div class="fuku" id="item1">
+<div class="fukuL">
+<img alt="シャルムビーバー ベルテッドロングコート" src="images/woman1.jpg"/></div>
+<div class="fukuLt">
+<h3>シャルムビーバー ベルテッドロングコート</h3><h5>PN：W-001</h5><h4>MATERIAL：ウール 90%、カシミヤ 10%
+<br/>SIZE：S・M・L</h4><p>¥49,500</p></div></div>
+<div class="fuku" id="item2">
+<div class="fuku2t">
+<h3>オーガンジー ティアードフレアパーティードレス</h3><h5>PN：W-002</h5><h4>MATERIAL：ポリエステル 100%
+<br/>SIZE：S・M・L</h4><p>¥35,200</p></div>
+<div class="fuku2">
+<img alt="オーガンジー ティアードフレアパーティードレス" src="images/woman22.jpg"/></div>
+</div>
+<div class="fuku" id="item3">
+<div class="fukuL">
+<img alt="ブレードトリミング ツイードジャケット" src="images/woman3.jpg"/></div>
+<div class="fukuLt">
+<h3>ブレードトリミング ツイードジャケット</h3><h5>PN：W-003</h5><h4>MATERIAL：コットン 65%、アクリル 25%、ポリエステル 10%
+<br/>SIZE：S・M・L</h4><p>¥28,600</p></div></div>
+<div class="fuku" id="item4">
+<div class="fuku2t">
+<h3>フロントフリル ボウタイシアーブラウス</h3><h5>PN：W-004</h5><h4>MATERIAL：シルク 100%
+<br/>SIZE：S・M・L</h4><p>¥16,500</p></div>
+<div class="fuku2">
+<img alt="フロントフリル ボウタイシアーブラウス" src="images/woman6.jpg"/></div>
+</div>
+<div class="fuku" id="item5">
+<div class="fukuL">
+<img alt="アートプリント フレアマキシスカート" src="images/woman2.jpg"/></div>
+<div class="fukuLt">
+<h3>アートプリント フレアマキシスカート</h3><h5>PN：W-005</h5><h4>MATERIAL：ポリエステル 100%
+<br/>SIZE：S・M・L</h4><p>¥19,800</p></div></div>
+</main>
+<footer>
+<p>© CLOTHÉRA</p>
+</footer>
+</body>
+</html>
